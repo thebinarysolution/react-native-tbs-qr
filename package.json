@@ -1,0 +1,175 @@
+{
+  "name": "react-native-tbs-qr",
+  "version": "0.1.0",
+  "description": "Modern React Native QR generate, scan, and permissions — New Architecture, TypeScript-first (TBS)",
+  "main": "lib/commonjs/index.js",
+  "module": "lib/module/index.js",
+  "types": "lib/typescript/src/index.d.ts",
+  "react-native": "src/index.ts",
+  "source": "src/index.ts",
+  "files": [
+    "src",
+    "lib",
+    "app.plugin.js",
+    "!**/__tests__",
+    "!**/__fixtures__"
+  ],
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./lib/typescript/src/index.d.ts",
+      "react-native": "./src/index.ts",
+      "module": "./lib/module/index.js",
+      "default": "./lib/commonjs/index.js"
+    },
+    "./generate": {
+      "source": "./src/generate/index.ts",
+      "types": "./lib/typescript/src/generate/index.d.ts",
+      "react-native": "./src/generate/index.ts",
+      "module": "./lib/module/generate/index.js",
+      "default": "./lib/commonjs/generate/index.js"
+    },
+    "./render/svg": {
+      "source": "./src/render/svg/index.ts",
+      "types": "./lib/typescript/src/render/svg/index.d.ts",
+      "react-native": "./src/render/svg/index.ts",
+      "module": "./lib/module/render/svg/index.js",
+      "default": "./lib/commonjs/render/svg/index.js"
+    },
+    "./render/rn-svg": {
+      "source": "./src/render/rn-svg/index.ts",
+      "types": "./lib/typescript/src/render/rn-svg/index.d.ts",
+      "react-native": "./src/render/rn-svg/index.ts",
+      "module": "./lib/module/render/rn-svg/index.js",
+      "default": "./lib/commonjs/render/rn-svg/index.js"
+    },
+    "./render/skia": {
+      "source": "./src/render/skia/index.ts",
+      "types": "./lib/typescript/src/render/skia/index.d.ts",
+      "react-native": "./src/render/skia/index.ts",
+      "module": "./lib/module/render/skia/index.js",
+      "default": "./lib/commonjs/render/skia/index.js"
+    },
+    "./scan": {
+      "source": "./src/scan/index.ts",
+      "types": "./lib/typescript/src/scan/index.d.ts",
+      "react-native": "./src/scan/index.ts",
+      "module": "./lib/module/scan/index.js",
+      "default": "./lib/commonjs/scan/index.js"
+    },
+    "./scan/vision-camera": {
+      "source": "./src/scan/vision-camera/index.ts",
+      "types": "./lib/typescript/src/scan/vision-camera/index.d.ts",
+      "react-native": "./src/scan/vision-camera/index.ts",
+      "module": "./lib/module/scan/vision-camera/index.js",
+      "default": "./lib/commonjs/scan/vision-camera/index.js"
+    },
+    "./scan/expo-camera": {
+      "source": "./src/scan/expo-camera/index.ts",
+      "types": "./lib/typescript/src/scan/expo-camera/index.d.ts",
+      "react-native": "./src/scan/expo-camera/index.ts",
+      "module": "./lib/module/scan/expo-camera/index.js",
+      "default": "./lib/commonjs/scan/expo-camera/index.js"
+    },
+    "./scan/web": {
+      "source": "./src/scan/web/index.ts",
+      "types": "./lib/typescript/src/scan/web/index.d.ts",
+      "react-native": "./src/scan/web/index.ts",
+      "module": "./lib/module/scan/web/index.js",
+      "default": "./lib/commonjs/scan/web/index.js"
+    },
+    "./scan/web-fallback": {
+      "source": "./src/scan/web-fallback/index.ts",
+      "types": "./lib/typescript/src/scan/web-fallback/index.d.ts",
+      "react-native": "./src/scan/web-fallback/index.ts",
+      "module": "./lib/module/scan/web-fallback/index.js",
+      "default": "./lib/commonjs/scan/web-fallback/index.js"
+    },
+    "./payloads": {
+      "source": "./src/payloads/index.ts",
+      "types": "./lib/typescript/src/payloads/index.d.ts",
+      "react-native": "./src/payloads/index.ts",
+      "module": "./lib/module/payloads/index.js",
+      "default": "./lib/commonjs/payloads/index.js"
+    },
+    "./permissions": {
+      "source": "./src/permissions/index.ts",
+      "types": "./lib/typescript/src/permissions/index.d.ts",
+      "react-native": "./src/permissions/index.ts",
+      "module": "./lib/module/permissions/index.js",
+      "default": "./lib/commonjs/permissions/index.js"
+    },
+    "./config": "./app.plugin.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "typescript": "tsc --noEmit",
+    "prepare": "bob build",
+    "build": "bob build",
+    "test": "npm run build && node --import tsx --test tests/*.test.ts",
+    "lint": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@shopify/react-native-skia": "*",
+    "expo-camera": "*",
+    "react": "*",
+    "react-native": "*",
+    "react-native-svg": "*",
+    "react-native-vision-camera": "*",
+    "react-native-vision-camera-barcode-scanner": "*",
+    "react-native-nitro-modules": "*",
+    "react-native-nitro-image": "*"
+  },
+  "peerDependenciesMeta": {
+    "react-native-svg": { "optional": true },
+    "@shopify/react-native-skia": { "optional": true },
+    "react-native-vision-camera": { "optional": true },
+    "react-native-vision-camera-barcode-scanner": { "optional": true },
+    "react-native-nitro-modules": { "optional": true },
+    "react-native-nitro-image": { "optional": true },
+    "expo-camera": { "optional": true }
+  },
+  "keywords": [
+    "react-native",
+    "qr",
+    "qrcode",
+    "scanner",
+    "camera",
+    "tbs",
+    "thebinarysolution",
+    "ios",
+    "android",
+    "expo",
+    "new-architecture"
+  ],
+  "author": "thebinarysolution",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thebinarysolution/react-native-tbs-qr.git"
+  },
+  "bugs": {
+    "url": "https://github.com/thebinarysolution/react-native-tbs-qr/issues"
+  },
+  "homepage": "https://github.com/thebinarysolution/react-native-tbs-qr#readme",
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "react": "19.0.0",
+    "react-native": "0.79.0",
+    "react-native-builder-bob": "^0.40.0",
+    "tsx": "^4.23.1",
+    "typescript": "^5.8.0"
+  },
+  "react-native-builder-bob": {
+    "source": "src",
+    "output": "lib",
+    "targets": [
+      "commonjs",
+      "module",
+      "typescript"
+    ]
+  },
+  "dependencies": {
+    "qr": "^0.6.0"
+  }
+}
